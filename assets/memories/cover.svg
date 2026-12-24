@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090b12"/>
+      <stop offset="55%" stop-color="#111624"/>
+      <stop offset="100%" stop-color="#0d101b"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="75%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="20%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect width="1280" height="720" fill="url(#g1)"/>
+  <rect width="1280" height="720" fill="url(#g2)"/>
+  <rect x="24" y="24" width="1232" height="672" rx="18" stroke="#22d3ee" stroke-opacity="0.28" stroke-dasharray="10 8" stroke-width="1.5"/>
+  <path d="M24 72V24H72M1208 24H1256V72M24 648V696H72M1208 696H1256V648" stroke="#22d3ee" stroke-width="2.5"/>
+  
+  <rect x="52" y="50" width="320" height="34" rx="17" fill="#0b0f19" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.55"/>
+  <text x="212" y="72" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.5">[MAIN GAME ARTWORK]</text>
+  <text x="640" y="490" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="34" font-weight="700">MEMORIES — ARTWORK PLACEHOLDER</text>
+  <text x="640" y="547" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="16">Unity 2D Detective / Mystery · Replace: assets/memories/cover.svg</text>
+</svg>
